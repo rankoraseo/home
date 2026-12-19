@@ -1,43 +1,43 @@
 # Rankora SEO Website
 
-A responsive, static SEO services website designed for GitHub Pages. Includes:
+A responsive static SEO services website built with HTML, CSS and JavaScript for GitHub Pages.
+
+## Pages
 - Home page (`index.html`)
-- Blog listing with search (`blog/index.html`)
-- Three sample blog articles
-- Responsive navigation and layouts
-- No images in blog articles
+- Blog listing (`blog/index.html`)
+- Six blog articles covering SEO fundamentals, keyword research, technical SEO, choosing an SEO expert in Lahore, and Shopify SEO.
+
+## SEO files
+- `robots.txt` allows public crawling and references the XML sitemap.
+- `sitemap.xml` lists the canonical homepage, blog index and six article URLs.
+- Each HTML page includes a self-referencing canonical URL, Open Graph and Twitter metadata, a favicon reference, and relevant JSON-LD structured data.
+- Keep canonical URLs and sitemap URLs aligned if the GitHub Pages project URL or custom domain changes.
 
 ## Publish with GitHub Pages
+1. Open **Settings → Pages** in the repository.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch `main` and folder `/ (root)`, then save.
+4. Confirm the published URL in the Pages settings.
 
-1. Create a new GitHub repository, for example `rankora-seo`.
-2. Upload all files and folders from this project. Keep `index.html` in the repository root.
-3. Open **Settings → Pages** in the repository.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Wait for GitHub Pages to publish. Your site URL will appear in the Pages settings.
-
-## Before publishing
-
-- Replace `hello@yourdomain.com` in `index.html` with your real business email.
-- Update the brand name and service copy if you want a different business identity.
-- Add your own articles by duplicating one of the HTML files in `blog/`, editing its title, description, content, and URL, then adding a matching article card to `blog/index.html` and the home-page preview in `index.html`.
-- Update page titles and meta descriptions for every new article.
-- For a custom domain, configure it in GitHub Pages settings and follow GitHub's DNS instructions.
+## Add an article
+Create an HTML file in `blog/` (or a folder with an `index.html`), provide a unique title, meta description, canonical URL and matching structured data, then add its URL to `sitemap.xml` and link to it from the blog listing and relevant pages.
 
 ## Project structure
-
 ```text
-rankora-seo-website/
+.
 ├── index.html
+├── favicon.svg
+├── robots.txt
+├── sitemap.xml
 ├── assets/
 │   ├── style.css
 │   └── script.js
-├── blog/
-│   ├── index.html
-│   ├── seo-basics.html
-│   ├── keyword-research.html
-│   └── technical-seo-checklist.html
-└── README.md
+└── blog/
+    ├── index.html
+    ├── how-to-choose-seo-expert-lahore.html
+    ├── keyword-research.html
+    ├── seo-basics.html
+    ├── technical-seo-checklist.html
+    ├── shopify-seo-audit-what-it-tells-you/index.html
+    └── what-to-expect-shopify-seo-consultant/index.html
 ```
-
-This is a static HTML/CSS/JavaScript site. No database, build command, or paid hosting is required for GitHub Pages.
